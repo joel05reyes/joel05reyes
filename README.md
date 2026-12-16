@@ -2,9 +2,9 @@
 
 **Estudiante de Ingeniería Electrónica · Universidad Distrital Francisco José de Caldas · Bogotá, Colombia**
 
-Portafolio de proyectos académicos en sistemas embebidos, control digital y procesamiento de señales. Abarcan desde el circuito analógico y la PCB hasta el firmware y el análisis de los datos.
+Portafolio de proyectos académicos en sistemas embebidos, control digital, procesamiento de señales y redes neuronales. Abarcan desde el circuito analógico y la PCB hasta el firmware y el análisis de los datos.
 
-*Electronic engineering student working on embedded systems, digital control and signal processing: from analog front-ends and PCBs to firmware and data analysis. Most repositories include a short summary in English.*
+*Electronic engineering student working on embedded systems, digital control, signal processing and neural networks: from analog front-ends and PCBs to firmware and data analysis. Most repositories include a short summary in English.*
 
 [LinkedIn](https://www.linkedin.com/in/joel-eduardo-reyes-barrios-936447305/)
 
@@ -73,8 +73,15 @@ Son proyectos académicos hechos en equipo. Cada repositorio indica sus autores 
 | **Lenguajes** | C++, Python, MATLAB, Kotlin |
 | **Electrónica** | Amplificadores de instrumentación, filtros activos, diseño de PCB en Altium |
 | **Control** | Identificación de sistemas, lugar de las raíces en el plano z, PI y PID digital |
-| **Señales y datos** | EMG, ECG, PPG, filtros digitales, procesamiento de imágenes, redes neuronales |
+| **Señales y datos** | EMG, ECG, PPG, filtros digitales, procesamiento de imágenes |
+| **Redes neuronales** | Redes convolucionales (CNN) en PyTorch, mapas autoorganizados (SOM), perceptrón, evaluación con datos no vistos |
+| **IA generativa** | Modelos de lenguaje locales con Ollama |
+| **Desarrollo web** | FastAPI, PostgreSQL, React, TypeScript, Docker |
 | **Comunicación** | UART, I2C, TCP y UDP por WiFi |
+
+## Experiencia
+
+- **Pasante de Ingeniería Electrónica**, Oficina de Extensión (IDEXUD), Universidad Distrital Francisco José de Caldas. Agosto a diciembre de 2026. Desarrollo web full stack e integración de un modelo de lenguaje local. El código es privado y pertenece a la entidad.
 
 ## Formación
 
