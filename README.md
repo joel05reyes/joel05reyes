@@ -2,9 +2,11 @@
 
 **Estudiante de Ingeniería Electrónica · Universidad Distrital Francisco José de Caldas · Bogotá, Colombia**
 
-Trabajo con sistemas embebidos, control digital y procesamiento de señales. Mis proyectos van desde el circuito analógico y la PCB hasta el firmware y el programa que interpreta los datos.
+Portafolio de proyectos académicos en sistemas embebidos, control digital y procesamiento de señales. Abarcan desde el circuito analógico y la PCB hasta el firmware y el análisis de los datos.
 
 *Electronic engineering student working on embedded systems, digital control and signal processing: from analog front-ends and PCBs to firmware and data analysis. Most repositories include a short summary in English.*
+
+[LinkedIn](https://www.linkedin.com/in/joel-eduardo-reyes-barrios-936447305/)
 
 ## Proyectos destacados
 
@@ -65,7 +67,7 @@ Son proyectos académicos hechos en equipo. Cada repositorio indica sus autores 
 
 ## Herramientas
 
-| Área | Con qué he trabajado |
+| Área | Herramientas y temas |
 |---|---|
 | **Microcontroladores** | ESP32, Arduino Mega, Raspberry Pi Pico W |
 | **Lenguajes** | C++, Python, MATLAB, Kotlin |
@@ -77,4 +79,5 @@ Son proyectos académicos hechos en equipo. Cada repositorio indica sus autores 
 ## Formación
 
 - **Ingeniería Electrónica**, Universidad Distrital Francisco José de Caldas. En curso desde 2021.
-- **Misión TIC 2022, Ruta 2**, MinTIC y Universidad El Bosque, 2021. Programa de 800 horas en programación, desarrollo de software y aplicaciones móviles.
+- **Misión TIC 2022, Ruta 2**, MinTIC y Universidad El Bosque, 2021. Programa de 800 horas con cuatro diplomados: Fundamentos de programación, Programación básica, Desarrollo de software y Desarrollo de aplicaciones móviles.
+- **Curso de iniciación al desarrollo con IA**, BIG school, 2026. 4 horas.
